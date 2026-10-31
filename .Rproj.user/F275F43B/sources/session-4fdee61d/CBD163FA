@@ -1,0 +1,26 @@
+{
+    "id": "CBD163FA",
+    "path": "C:/Users/econa/Desktop/india-activity-nowcast/scripts/05_live_nowcast.R",
+    "project_path": "scripts/05_live_nowcast.R",
+    "type": "r_source",
+    "hash": "3240148045",
+    "contents": "",
+    "dirty": true,
+    "created": 1793445368939.0,
+    "source_on_save": false,
+    "relative_order": 6,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "59,21",
+        "scrollLine": "38"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1793445384,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1793446656910,
+    "read_only": false,
+    "read_only_alternatives": []
+}

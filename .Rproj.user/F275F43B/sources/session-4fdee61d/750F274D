@@ -1,0 +1,27 @@
+{
+    "id": "750F274D",
+    "path": "C:/Users/econa/Desktop/india-activity-nowcast/scripts/03_pca_index.R",
+    "project_path": "scripts/03_pca_index.R",
+    "type": "r_source",
+    "hash": "2038882235",
+    "contents": "",
+    "dirty": true,
+    "created": 1792292658509.0,
+    "source_on_save": false,
+    "relative_order": 8,
+    "properties": {
+        "tempName": "Untitled1",
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "138,49",
+        "scrollLine": "117"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1791732283,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1793446391891,
+    "read_only": false,
+    "read_only_alternatives": []
+}
