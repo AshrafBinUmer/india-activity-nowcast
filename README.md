@@ -1,4 +1,18 @@
----
+# High-Frequency Indian Economic Activity Index & Real GDP Nowcasting Framework
+
+An econometric tracking and mixed-frequency nowcasting pipeline for Indian Quarterly Real GDP YoY Growth using an 8-indicator balanced monthly panel (2014–2026).
+
+------------------------------------------------------------------------
+
+## 1. Executive Summary & Architecture
+
+Official Indian Real GDP estimates from the Ministry of Statistics and Programme Implementation (MoSPI) are published with a \~60-day lag. To bridge this information gap, this project constructs a two-stage nowcasting engine:
+
+1.  **Dimensionality Reduction (Static Factor Model):** Compresses an 8-indicator balanced panel across 4 macroeconomic pillars into a single latent monthly Activity Index ($PC_1$) via Principal Component Analysis (PCA).
+2.  **Mixed-Frequency Nowcasting (U-MIDAS & Bridge Equations):** Maps intra-quarter monthly activity to official MoSPI Quarterly Real GDP YoY growth, evaluated under both strict expanding-window Out-of-Sample (OOS) backtesting and Unrestricted MIDAS (U-MIDAS) information flows.
+
+Monthly Indicators (8) ──\> FRED-MD MAD Winsorization ──\> Factor Model (PC1: 47% Var) │ MoSPI Real GDP YoY \<── U-MIDAS / Recursive OOS Bridge Equation \<─┘ 
+
 
 ## 2. Macroeconomic Taxonomy & Data Architecture
 The pipeline tracks a balanced 144-month horizon (April 2014 to March 2026) with zero missing observations:
